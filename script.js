@@ -37,16 +37,18 @@ function playRound(humanChoice) {
 function endGame() {
     if (humanScore === 5) {
         scenario.textContent = "You won :D";
-        outcome.textContent = "You shining star you"
+        outcome.textContent = "You shining star you";
     } else {
         scenario.textContent = "You lost :(";
-        outcome.textContent = "Better luck next time"
+        outcome.textContent = "Better luck next time";
     }
 
     const restart = document.createElement("button");
     restart.textContent = "Play Again";
     container.appendChild(restart);
-    /* Add event listener to reset game */
+    restart.addEventListener("click", (e) => {
+        location.reload();
+    });
 }
 
 window.addEventListener("click", (e) => {
