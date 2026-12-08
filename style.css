@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10%;
+    font-family: monospace;
+    text-align: center;
+}
+
+.btns, #scores {
+    margin: 2rem;
+}
+
+button {
+    padding: 0.5rem;
+    font-family: monospace;
+}
+
+button:hover {
+    box-shadow: 0 5px 10px 0 rgba(0,0,0,0.5);
+}
